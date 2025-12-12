@@ -1,0 +1,321 @@
+@font-face {
+    font-family: "Space_Mono";
+    src: url("fonts/SpaceMono-Regular.ttf") format("truetype");
+    font-weight: 400;
+}   
+
+@font-face {
+    font-family: "Space_Mono";
+    src: url("fonts/SpaceMono-Bold.ttf") format("truetype");
+    font-weight: 700;
+}   
+
+:root {
+    --neutral-900: #141D2F;
+    --neutral-800: #1E2A47;
+    --neutral-700: #2B3442;
+    --neutral-500: #4B6A9B;
+    --neutral-300: #697C9A;
+    --neutral-200: #90A4D4;
+    --neutral-100: #F6F8FF;
+    --neutral-0: #FFFFFF;
+    --blue-300: #60ABFF;
+    --blue-500: #0079FF;
+    --red-500: #F74646;
+}
+
+.text-preset-1 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 26px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    font-weight: 700;
+}
+
+.text-preset-2 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 22px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    font-weight: 700;
+}
+
+.text-preset-3 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    font-weight: 400;
+}
+
+.text-preset-4 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    font-weight: 400;
+}
+
+.text-preset-5 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    font-weight: 700;
+}
+
+.text-preset-6 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    font-weight: 400;
+    color: var(--neutral-500);
+}
+
+.text-preset-7 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 13px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    font-weight: 400;
+    color: var(--neutral-500);
+}
+
+.text-preset-8 {
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 2.5px;
+    font-weight: 700;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--neutral-100);
+}
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100%;
+	overflow: hidden;
+    width: 1140px;
+    height: 900px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 730px;
+    height: 570px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 26px;
+    margin-bottom: 50px;
+}
+
+.header__darkmode {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    cursor: pointer;
+}
+
+.header__darkmode-dark {
+    margin-right: 19px;
+    color: var(--neutral-500);
+}
+
+.header__darkmode-moon svg {
+    color: var(--neutral-500);
+}
+
+.search {
+    display: flex;
+}
+
+.search__line {
+    display: flex;
+    align-items: center;
+    height: 69px;
+    width: 730px;
+    background-color: var(--neutral-0);
+    border-radius: 16px;
+    box-shadow: 0px 8px 20px var(--neutral-200);
+    margin-bottom: 40px;
+}
+
+.serch__line-lens {
+    margin: 23px 20px 22px 24px;
+    display: flex;
+    align-items: center;
+    color: var(--blue-500);
+}
+
+.search__line-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    width: 107px;
+    height: 48px;
+    border-radius: 10px;
+    background-color: var(--blue-500); 
+    margin-left: auto;
+    color: var(--neutral-0);
+    cursor: pointer;
+}
+.search__line-btn:active {
+    background-color: var(--blue-300);
+}
+
+.search__container {
+    display: flex;
+    width: 587px;
+    height: 25px;
+    justify-content: flex-start;
+    align-items: center;
+}
+.search__line-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--neutral-900);
+    flex: 1;
+    font-family: "Space_Mono", "Arial", sans-serif;
+    font-size: 18px;
+    line-height: 25px;
+}
+
+.octocat {
+    display: flex;
+    width: 730px;
+    height: 395px;
+    background-color: var(--neutral-0);
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px var(--neutral-200);
+
+}
+
+.octocat__container {
+    margin: 48px;
+    display: flex;
+    gap: 32px;
+}
+
+.octocat__header {
+    display: flex;
+    width: 480px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.octocat__header-name {
+    color: var(--neutral-700);
+    margin: 0px;
+}
+
+.octocat__header-data {
+    color: var(--neutral-500);
+}
+
+.octocat__subtitle {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2px;
+}
+
+.octocat__tag {
+    color: var(--blue-500);
+}
+
+.octocat__bio {
+    color: var(--neutral-500);
+    margin: 24px 0px;
+}
+
+.octocat__info {
+    display: flex;
+    flex-direction: column;
+}
+
+.octocat__counter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 480px;
+    height: 85px;
+    border-radius: 10px;
+    background-color: var(--neutral-100);
+}
+
+.octocat__counter:hover {
+    background-color: rgba(175, 179, 184, 1);
+}
+
+
+.octocat__counter-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 32px;
+}
+
+.octocat__counter p {
+    margin: 0;
+    padding: 0;
+}
+
+.octocat__footer {
+    display: flex;
+    flex-direction: column;
+    margin-top: 24px;
+    height: 62px;
+}
+
+.octocat__footer-first {
+    display: flex;
+    margin-bottom: 16px;
+}
+
+.octocat__footer-second {
+    display: flex;
+}
+
+.octocat__footer-local,
+.octocat__footer-twitter,
+.octocat__footer-link,
+.octocat__footer-company {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 232px;
+    height: 23px;
+    margin-right: 16px;
+ }
+
+.octocat__footer-twitter {
+    opacity: 70%;
+}
+
+.octocat__footer-link:hover {
+    border: 2px solid var(--blue-500);
+    border-radius: 6px;
+}
+
+.octocat__footer-link a{
+    text-decoration: none;
+}
+
+.octocat__footer-link:active {
+    text-decoration: underline;
+}
